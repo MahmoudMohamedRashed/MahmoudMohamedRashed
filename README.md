@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mahmoud Mohamed Rashed</h1>
 <h3 align="center">Dedicated and motivated computer engineering with a strong foundation in C++, software and algorithm using (C \ C++), embedded system, some applications such as (Matlab, Proteus, Logic Works, Packet tracer, NI Multisim, QtCreator), I have good knowledge also in data structure, algorithm of encryption and computer science concepts, image processing and computer vision</h3>
 
-- 🌱 **Software Engineering**
+- 🌱 **Software Engineer**
 
 - 📫 How to reach me **mahmoudmohamedrashed2002@gmail.com**
 
